@@ -1,0 +1,4 @@
+requests
+numpy
+matplotlib
+torch==1.12.1
